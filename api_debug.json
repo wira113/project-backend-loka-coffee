@@ -1,0 +1,48 @@
+{
+    "id": 3,
+    "name": "Espresso",
+    "slug": "espresso",
+    "description": "Espresso adalah minuman kopi yang dibuat dengan cara menyeduh bubuk kopi halus menggunakan tekanan tinggi dan air panas dalam waktu singkat. Hasilnya adalah kopi yang kental, pekat, dan memiliki rasa yang kuat.",
+    "base_price": 20000,
+    "category": {
+        "id": 1,
+        "name": "coffee",
+        "slug": "coffee"
+    },
+    "primary_image": "http:\/\/localhost:8000\/storage\/products\/5sftAJLwqAEtIvjPy6seODWXV8Ews7tdHVTpcCAx.webp",
+    "all_images": [
+        {
+            "url": "http:\/\/localhost:8000\/storage\/products\/5sftAJLwqAEtIvjPy6seODWXV8Ews7tdHVTpcCAx.webp",
+            "alt": "Espresso",
+            "primary": true
+        }
+    ],
+    "availability": {
+        "is_available": true,
+        "status_text": "In Stock"
+    },
+    "is_bestseller": true,
+    "variants": [
+        {
+            "id": 6,
+            "name": "regular",
+            "price_adjustment": 0,
+            "is_available": true
+        },
+        {
+            "id": 7,
+            "name": "medium",
+            "price_adjustment": 2000,
+            "is_available": true
+        },
+        {
+            "id": 8,
+            "name": "large",
+            "price_adjustment": 5000,
+            "is_available": true
+        }
+    ],
+    "toppings": [],
+    "created_at": "2026-04-13T10:11:16+00:00",
+    "updated_at": "2026-04-14T11:45:27+00:00"
+}
